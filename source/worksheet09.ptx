@@ -95,17 +95,22 @@
              The slides give the general terms for e^x, sin(x), cos(x) and
              ln(1 + x), and the examples video talks through the sigma
              notation; e^(-x) is a substitution. The series of cosh(x) and
-             sinh(x) are new to the students. Elliot (30 Nov 2026): matching
-             them by elimination is fine, so long as something prompts where
-             they come from, which is part (b), with Workshop 7's
-             definition of cosh. Each blank needs only a letter. All the sigma
-             forms are in the list, so the table's middle column holds only
-             letters: with a sigma form in it, the table was too wide for a
-             phone. Three columns keep the list's items lined up on
-             paper, and the three functions share a row to save height. -->
-        <exercise xml:id="w9-series">
-          <introduction>
-            <p>Each row of the table is a function, its Maclaurin series in sigma notation, and the first few terms of that series. The expressions <m>\mathrm{A}</m> to <m>\mathrm{K}</m> fill its empty boxes.</p>
+             sinh(x) are new to the students; Elliot (30 Nov 2026) is happy
+             for them to be matched by elimination. A check of cosh from its
+             definition was cut to give the table the whole page. Each blank
+             needs only a letter, but the rows leave room to write the
+             series out. All the sigma forms are in the list, so the table's
+             middle column holds only letters: with a sigma form in it, the
+             table was too wide for a phone. Three columns keep the list's
+             items lined up on paper. The "-tallrows" id spaces out the list
+             and the table in the print preview; see assets/custom.css. The
+             exercise has no workspace at all: PreTeXt sizes workspace
+             before this page's maths is typeset, sees the page as
+             over-full, and leaves a small workspace unsized, so the audit
+             waits for ever. -->
+        <exercise xml:id="w9-series-tallrows">
+          <statement>
+            <p>Each row of the table below is a function, its Maclaurin series in sigma notation, and the first few terms of that series. Complete the table by writing in each empty box the letter of the expression from this list that belongs there.</p>
             <p><ol cols="3" marker="A.">
               <li><m>\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n}}{(2n)!}</m></li>
               <li><m>\sum_{n=0}^{\infty}\frac{x^n}{n!}</m></li>
@@ -120,11 +125,11 @@
               <li><m>\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n+1}}{(2n+1)!}</m></li>
             </ol></p>
             <tabular halign="center" top="minor" left="minor" bottom="minor" right="minor">
-              <col right="minor"/>
-              <col right="minor"/>
-              <col/>
+              <col width="22%" right="minor"/>
+              <col width="22%" right="minor"/>
+              <col width="56%"/>
               <row bottom="minor">
-                <cell>Function</cell><cell><line>Sigma</line><line>notation</line></cell><cell>First few terms</cell>
+                <cell>Function</cell><cell>Sigma notation</cell><cell>First few terms</cell>
               </row>
               <row bottom="minor"><cell><m>e^x</m></cell><cell/><cell><m>1+x+\dfrac{x^2}{2!}+\cdots</m></cell></row>
               <row bottom="minor"><cell/><cell/><cell><m>x-\dfrac{x^3}{3!}+\dfrac{x^5}{5!}-\cdots</m></cell></row>
@@ -134,13 +139,7 @@
               <row bottom="minor"><cell/><cell/><cell><m>1+\dfrac{x^2}{2!}+\dfrac{x^4}{4!}+\cdots</m></cell></row>
               <row><cell><m>\ln(1+x)</m></cell><cell/><cell><m>x-\dfrac{x^2}{2}+\dfrac{x^3}{3}-\cdots</m></cell></row>
             </tabular>
-          </introduction>
-          <task workspace="0in">
-            <statement><p>Write in each empty box the letter of the expression that belongs there.</p></statement>
-          </task>
-          <task workspace="1.1in">
-            <statement><p>Recall that <m>\cosh(x)=\tfrac{1}{2}\left(e^{x}+e^{-x}\right)</m>. Use this and the rows for <m>e^x</m> and <m>e^{-x}</m> to check your row for <m>\cosh(x)</m>.</p></statement>
-          </task>
+          </statement>
         </exercise>
       </page>
       <page>

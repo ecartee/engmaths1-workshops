@@ -148,3 +148,20 @@ body.letter .displaymath {
     margin: 0 !important;
   }
 }
+
+/*
+ * Room to write in a table. PreTeXt stretches only workspace to fill a
+ * printed page, so a page that is all table (Workshop 9's series table)
+ * would end half empty. In the print preview, an exercise whose xml:id
+ * ends in "-tallrows" gets table rows tall enough to write in and more
+ * space between the items of its lists. The row height is set by hand to
+ * fill that page, leaving about 20px spare in Firefox, which lays the page
+ * out a little taller than Chromium; the audit's bottom-edge check fails
+ * if it is made too tall.
+ */
+:is(body.a4, body.letter) .ptx-content [id$="-tallrows"] tr + tr > td {
+  height: 0.62in;
+}
+:is(body.a4, body.letter) .ptx-content [id$="-tallrows"] li {
+  margin-bottom: 1em;
+}
