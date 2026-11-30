@@ -128,3 +128,23 @@ body.letter .displaymath {
     padding-right: 0;
   }
 }
+
+/*
+ * A figure beside the first tasks. An exercise whose xml:id ends in
+ * "-figright" floats the figure in its introduction to the right, so the
+ * tasks after it run down its left side (Workshop 9's contour map). The
+ * width here overrides the one set in the source. Phones keep the figure
+ * full width above the tasks.
+ */
+.ptx-content [id$="-figright"] > .introduction .image-box {
+  float: right;
+  width: 50% !important;
+  margin: 0.25em 0 0.5em 1.5em !important;
+}
+@media (max-width: 600px) {
+  body:not(.a4):not(.letter) .ptx-content [id$="-figright"] > .introduction .image-box {
+    float: none;
+    width: 100% !important;
+    margin: 0 !important;
+  }
+}

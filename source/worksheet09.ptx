@@ -18,7 +18,9 @@
      brackets, where the slides use bold and round brackets. Elliot prefers
      sin(x) and ln(x) with parentheses.
      One matrix runs through the sheet: J in Exercise 1 returns in the
-     challenge.
+     challenge, written out again there.
+     The one figure, the contour map in Exercise 7, is the problem's data;
+     the students draw the directions on it.
      Plan: about 33 minutes of core work, counting discussion parts double,
      plus an optional challenge. Each page heading names the highest Bloom
      level that page reaches; the warm-up stays at Understand. -->
@@ -51,10 +53,10 @@
             <statement><p>Write the eigenvalues in exponential form. How do they match the rotation?</p></statement>
           </task>
         </exercise>
-        <!-- Understand, then a short Create (Week 10 videos 3-4): complex
-             eigenvalues of a real matrix come in conjugate pairs, and the
-             trace and determinant are their sum and product. Part (c) has
-             many right answers, each checked with part (b). -->
+        <!-- Understand (Week 10 videos 3-4): complex eigenvalues of a real
+             matrix come in conjugate pairs, and the trace and determinant
+             are their sum and product, as in Workshop 8's characteristic
+             equation. -->
         <exercise xml:id="w9-conjugate-twocol">
           <introduction>
             <p>Suppose that <m>A</m> is a <m>2\times 2</m> matrix with real entries, and that <m>3-2j</m> is an eigenvalue of <m>A</m>.</p>
@@ -65,40 +67,10 @@
           <task workspace="1.0in">
             <statement><p>Find the trace and determinant of <m>A</m>.</p></statement>
           </task>
-          <task workspace="1.4in">
-            <statement><p>Write down a matrix <m>A</m> that fits, and check it.</p></statement>
-          </task>
         </exercise>
-      </page>
-      <page>
-        <assemblage>
-          <title>Practice: Series and Partial Derivatives</title>
-        </assemblage>
-        <!-- Remember and Understand (Week 11 video 1, with Week 9's cosh and
-             sinh). The video lists the series of e^x, sin(x) and cos(x);
-             the other three follow from them by sign patterns or from the
-             exponential definitions of cosh and sinh. Answers go in the
-             blank column, so the exercise needs no workspace. -->
-        <exercise xml:id="w9-match" workspace="0in">
-          <statement>
-            <p>Each series below is the Maclaurin series of one of <m>e^x</m>, <m>e^{-x}</m>, <m>\cos(x)</m>, <m>\sin(x)</m>, <m>\cosh(x)</m> and <m>\sinh(x)</m>. Write the matching function next to each series.</p>
-            <tabular halign="center" top="minor" left="minor" bottom="minor" right="minor">
-              <col right="minor"/>
-              <col width="30%"/>
-              <row bottom="minor">
-                <cell>Series</cell><cell>Function</cell>
-              </row>
-              <row bottom="minor"><cell><m>1+\dfrac{x^2}{2!}+\dfrac{x^4}{4!}+\cdots</m></cell><cell/></row>
-              <row bottom="minor"><cell><m>x-\dfrac{x^3}{3!}+\dfrac{x^5}{5!}-\cdots</m></cell><cell/></row>
-              <row bottom="minor"><cell><m>1-x+\dfrac{x^2}{2!}-\dfrac{x^3}{3!}+\dfrac{x^4}{4!}-\cdots</m></cell><cell/></row>
-              <row bottom="minor"><cell><m>x+\dfrac{x^3}{3!}+\dfrac{x^5}{5!}+\cdots</m></cell><cell/></row>
-              <row bottom="minor"><cell><m>1+x+\dfrac{x^2}{2!}+\dfrac{x^3}{3!}+\dfrac{x^4}{4!}+\cdots</m></cell><cell/></row>
-              <row><cell><m>1-\dfrac{x^2}{2!}+\dfrac{x^4}{4!}-\cdots</m></cell><cell/></row>
-            </tabular>
-          </statement>
-        </exercise>
-        <!-- Apply (Week 11 video 2). The examples video warns that students
-             drop the factor that does not depend on the variable they are
+        <!-- Apply (Week 11 video 2), new material in the warm-up as in
+             Workshop 8. The examples video warns that students drop the
+             factor that does not depend on the variable they are
              differentiating by; part (b) tests exactly that. -->
         <exercise xml:id="w9-partials-twocol">
           <introduction>
@@ -114,13 +86,75 @@
       </page>
       <page>
         <assemblage>
+          <title>Practice: Maclaurin Series</title>
+        </assemblage>
+        <!-- Remember and Understand (Week 11 video 1, with Week 9's cosh and
+             sinh). The layout of function, sigma notation and first terms,
+             with the missing entries in a lettered list, is adapted from
+             the Maclaurin table on Elliot's Math 152 HOGU Session 10 sheet.
+             The slides give the general terms for e^x, sin(x), cos(x) and
+             ln(1 + x), and the examples video talks through the sigma
+             notation; e^(-x) is a substitution. The series of cosh(x) and
+             sinh(x) are new to the students. Elliot (30 Nov 2026): matching
+             them by elimination is fine, so long as something prompts where
+             they come from, which is part (b), with Workshop 7's
+             definition of cosh. Each blank needs only a letter. All the sigma
+             forms are in the list, so the table's middle column holds only
+             letters: with a sigma form in it, the table was too wide for a
+             phone. Three columns keep the list's items lined up on
+             paper, and the three functions share a row to save height. -->
+        <exercise xml:id="w9-series">
+          <introduction>
+            <p>Each row of the table is a function, its Maclaurin series in sigma notation, and the first few terms of that series. The expressions <m>\mathrm{A}</m> to <m>\mathrm{K}</m> fill its empty boxes.</p>
+            <p><ol cols="3" marker="A.">
+              <li><m>\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n}}{(2n)!}</m></li>
+              <li><m>\sum_{n=0}^{\infty}\frac{x^n}{n!}</m></li>
+              <li><m>\sum_{n=1}^{\infty}(-1)^{n+1}\frac{x^n}{n}</m></li>
+              <li><m>\sinh(x)</m></li>
+              <li><m>\sin(x)</m></li>
+              <li><m>\cosh(x)</m></li>
+              <li><m>\sum_{n=0}^{\infty}\frac{x^{2n+1}}{(2n+1)!}</m></li>
+              <li><m>\sum_{n=0}^{\infty}(-1)^n\frac{x^n}{n!}</m></li>
+              <li><m>\sum_{n=0}^{\infty}\frac{x^{2n}}{(2n)!}</m></li>
+              <li><m>1-\frac{x^2}{2!}+\frac{x^4}{4!}-\cdots</m></li>
+              <li><m>\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n+1}}{(2n+1)!}</m></li>
+            </ol></p>
+            <tabular halign="center" top="minor" left="minor" bottom="minor" right="minor">
+              <col right="minor"/>
+              <col right="minor"/>
+              <col/>
+              <row bottom="minor">
+                <cell>Function</cell><cell><line>Sigma</line><line>notation</line></cell><cell>First few terms</cell>
+              </row>
+              <row bottom="minor"><cell><m>e^x</m></cell><cell/><cell><m>1+x+\dfrac{x^2}{2!}+\cdots</m></cell></row>
+              <row bottom="minor"><cell/><cell/><cell><m>x-\dfrac{x^3}{3!}+\dfrac{x^5}{5!}-\cdots</m></cell></row>
+              <row bottom="minor"><cell><m>\cos(x)</m></cell><cell/><cell/></row>
+              <row bottom="minor"><cell><m>e^{-x}</m></cell><cell/><cell><m>1-x+\dfrac{x^2}{2!}-\cdots</m></cell></row>
+              <row bottom="minor"><cell/><cell/><cell><m>x+\dfrac{x^3}{3!}+\dfrac{x^5}{5!}+\cdots</m></cell></row>
+              <row bottom="minor"><cell/><cell/><cell><m>1+\dfrac{x^2}{2!}+\dfrac{x^4}{4!}+\cdots</m></cell></row>
+              <row><cell><m>\ln(1+x)</m></cell><cell/><cell><m>x-\dfrac{x^2}{2}+\dfrac{x^3}{3}-\cdots</m></cell></row>
+            </tabular>
+          </introduction>
+          <task workspace="0in">
+            <statement><p>Write in each empty box the letter of the expression that belongs there.</p></statement>
+          </task>
+          <task workspace="1.1in">
+            <statement><p>Recall that <m>\cosh(x)=\tfrac{1}{2}\left(e^{x}+e^{-x}\right)</m>. Use this and the rows for <m>e^x</m> and <m>e^{-x}</m> to check your row for <m>\cosh(x)</m>.</p></statement>
+          </task>
+        </exercise>
+      </page>
+      <page>
+        <assemblage>
           <title>Analyse: Two Ways to a Limit</title>
         </assemblage>
         <!-- Apply two ways, then Analyse (Week 11 video 1, which derives
              l'Hopital's rule from Maclaurin series). Splitting (a) and (b)
              between neighbours covers both methods in the time of one.
-             Part (c) is about which method the students found easier: one
-             needs l'Hopital's rule many times, the other one line. -->
+             Part (c) asks which method suits a limit where l'Hopital's rule
+             needs the product and chain rules at every step and the series
+             needs a substitution, like Exercise 4's row for e^(-x). It
+             replaced a numerator built from the first terms of a series,
+             which Elliot found contrived (30 Nov 2026). -->
         <exercise xml:id="w9-limit">
           <introduction>
             <p>Work with a neighbour. One of you does part (a), the other does part (b), and then you compare your answers.
@@ -136,7 +170,7 @@
           <task workspace="1.5in">
             <statement>
               <p>Which method would you use for the limit below? Use it to evaluate the limit.
-              <me>\lim_{x\to 0}\frac{\sin(x)-x+\frac{1}{6}x^3}{x^5}</me>
+              <me>\lim_{x\to 0}\frac{1-\cos(x^2)}{x^4}</me>
               </p>
             </statement>
           </task>
@@ -147,27 +181,31 @@
           <title>Evaluate: Two Estimates</title>
         </assemblage>
         <!-- Apply, then Evaluate (Week 11 video 1). The slides give the
-             range of x for which the series of ln(1 + x) works and say a
-             Taylor series is only valid for small steps; part (c) asks the
-             students to find that reason from their own numbers. Adapted,
-             with a different number and a different log rule, from a pair
-             on Elliot's Math 152 HOGU Session 10 sheet. -->
+             range of x for which the series of ln(1 + x) works, and say
+             that more terms make a better approximation but only for small
+             steps; part (c) asks the students to find both from their own
+             numbers. The idea of judging two students' estimates comes from
+             a pair on Elliot's Math 152 HOGU Session 10 sheet, but here
+             both students substitute straight into the series (Elliot,
+             30 Nov 2026: no student would think of that sheet's
+             rewriting). -->
         <exercise xml:id="w9-estimates">
           <introduction>
-            <p>The Maclaurin series of <m>\ln(1+x)</m> begins <m>x-\frac{1}{2}x^2+\frac{1}{3}x^3-\cdots</m>. Two students use these three terms to estimate <m>\ln(4)</m>.</p>
+            <p>The Maclaurin series of <m>\ln(1+x)</m> begins <m>x-\frac{1}{2}x^2+\frac{1}{3}x^3-\cdots</m>. Two students each use just these three terms.</p>
             <ul>
-              <li><p>Student A substitutes <m>x=3</m>.</p></li>
-              <li><p>Student B writes <m>\ln(4)=-2\ln(1-\frac{1}{2})</m> and substitutes <m>x=-\frac{1}{2}</m>.</p></li>
+              <li><p>Student A substitutes <m>x=\frac{1}{2}</m> to estimate <m>\ln(1.5)</m>.</p></li>
+              <li><p>Student B substitutes <m>x=3</m> to estimate <m>\ln(4)</m>.</p></li>
             </ul>
+            <p>A calculator gives <m>\ln(1.5)\approx 0.405</m> and <m>\ln(4)\approx 1.386</m>.</p>
           </introduction>
-          <task workspace="1.5in">
+          <task workspace="1.3in">
             <statement><p>Find Student A's estimate.</p></statement>
           </task>
-          <task workspace="1.5in">
+          <task workspace="1.3in">
             <statement><p>Find Student B's estimate.</p></statement>
           </task>
           <task workspace="2.2in">
-            <statement><p>A calculator gives <m>\ln(4)\approx 1.386</m>. Explain in your own words why one estimate is so much better than the other.</p></statement>
+            <statement><p>Student B says that using more terms of the series will fix their estimate. Find the next two terms for each student. Is Student B right? Explain in your own words.</p></statement>
           </task>
         </exercise>
       </page>
@@ -180,22 +218,31 @@
              not round, so part (d), about the students' own answers to (b)
              and (c), tests the idea that the gradient points uphill in the
              steepest direction. The numbers were chosen so that the length
-             of the gradient is a whole number. -->
-        <exercise xml:id="w9-hill">
+             of the gradient is a whole number. Elliot asked for something
+             to look at (30 Nov 2026): the contour map is the problem's
+             data, generated by a script, and the students draw both
+             directions on it themselves. Its contours are every 4 units of
+             height, one of them through (3, 2), on a unit grid so that the
+             arrows can be drawn by counting squares. The "-figright" id floats
+             the map beside parts (a) to (c); see assets/custom.css. -->
+        <exercise xml:id="w9-hill-figright">
           <introduction>
-            <p>Suppose that a hill has height <m>h(x,y)=100-x^2-2y^2</m>, so its summit is above the point <m>(0,0)</m>. You are standing on the hill above the point <m>(3,2)</m>.</p>
+            <p>Suppose that a hill has height <m>h(x,y)=100-x^2-2y^2</m>, so its summit is above the point <m>(0,0)</m>. You are standing on the hill above the point <m>(3,2)</m>. The map shows contour lines of the hill, labelled with their heights.</p>
+            <image source="hill-contours.svg" width="50%">
+              <description>A contour map on a grid of unit squares, with x from minus 5.5 to 5.5 and y from minus 4 to 4. Seven ellipses are centred at the origin, each about 1.4 times as wide as it is tall, for heights 99, 95, 91, 87, 83, 79 and 75 from the inside out. The heights 99, 91, 83 and 75 are labelled where the ellipses cross the negative x-axis. The innermost ellipse crosses the x-axis at plus and minus 1 and the outermost at plus and minus 5. A dot at the origin is labelled summit, and a dot at the point (3, 2) lies on the contour for height 83.</description>
+            </image>
           </introduction>
-          <task workspace="0.9in">
+          <task workspace="0.8in">
             <statement><p>Find <m>\nabla h</m> at <m>(3,2)</m>.</p></statement>
           </task>
-          <task workspace="1.5in">
+          <task workspace="1.3in">
             <statement><p>Find the slope you feel if you walk directly towards the summit.</p></statement>
           </task>
-          <task workspace="1.5in">
+          <task workspace="1.3in">
             <statement><p>Find the direction in which the hill is steepest at <m>(3,2)</m>, and the slope in that direction.</p></statement>
           </task>
-          <task workspace="1.3in">
-            <statement><p>Compare your answers to parts (b) and (c). Is walking directly towards the summit the steepest way up?</p></statement>
+          <task workspace="0.9in">
+            <statement><p>On the map, draw arrows from <m>(3,2)</m> in the directions of parts (b) and (c). How does each arrow cross the contour line through <m>(3,2)</m>? Is walking directly towards the summit the steepest way up?</p></statement>
           </task>
         </exercise>
       </page>
@@ -204,29 +251,35 @@
           <title>Challenge: The Exponential of a Matrix</title>
         </assemblage>
         <!-- Deep: matrix powers (Week 3), the rotation matrix (Weeks 3 and
-             10) and Maclaurin series (Week 11), with J from Exercise 1.
-             Part (a) is a short warm-in: its matrix is a shear, like the
-             italic shear of Workshop 2. Adapted from Elliot's UChicago
-             Math 183 Worksheet 7, without the diagonalisation that version
-             needs. The conclusion's claim is the same series argument as
-             Week 8 video 5. -->
+             10) and Maclaurin series (Week 11), with J from Exercise 1,
+             written out again so that nobody has to turn back (Elliot,
+             30 Nov 2026). Part (a) is a short warm-in: its matrix is a
+             shear, like the italic shear of Workshop 2. Part (c) states the
+             target as a matrix. Adapted from Elliot's UChicago Math 183
+             Worksheet 7, without the diagonalisation that version needs.
+             The conclusion's claim is the same series argument as Week 8
+             video 5. -->
         <exercise xml:id="w9-challenge">
           <introduction>
             <p>The Maclaurin series of <m>e^x</m> suggests a definition of the exponential of a square matrix <m>M</m>:
-            <me>\exp(M)=I+M+\frac{M^2}{2!}+\frac{M^3}{3!}+\cdots</me>
+            <me>\exp(M)=I+M+\frac{M^2}{2!}+\cdots</me>
             </p>
           </introduction>
-          <task workspace="1.1in">
+          <task workspace="0.9in">
             <statement><p>Let <m>N=\begin{bmatrix}0 \amp 1\\0 \amp 0\end{bmatrix}</m>. Find <m>\exp(tN)</m> for a number <m>t</m>.</p></statement>
           </task>
-          <task workspace="1.0in">
-            <statement><p>Let <m>J</m> be the matrix from Exercise 1. Find <m>J^2</m>, <m>J^3</m> and <m>J^4</m>.</p></statement>
-          </task>
-          <task workspace="1.4in">
-            <statement><p>Show that <m>\exp(\theta J)=\cos(\theta)I+\sin(\theta)J</m>.</p></statement>
-          </task>
           <task workspace="0.9in">
-            <statement><p>Write <m>\exp(\theta J)</m> as a single matrix. What does it do to vectors?</p></statement>
+            <statement><p>Let <m>J=\begin{bmatrix}0 \amp -1\\1 \amp 0\end{bmatrix}</m>. Find <m>J^2</m>, <m>J^3</m> and <m>J^4</m>.</p></statement>
+          </task>
+          <task workspace="1.3in">
+            <statement>
+              <p>Show that <m>\exp(\theta J)</m> is the matrix
+              <me>\begin{bmatrix}\cos(\theta) \amp -\sin(\theta)\\ \sin(\theta) \amp \cos(\theta)\end{bmatrix}.</me>
+              </p>
+            </statement>
+          </task>
+          <task workspace="0.5in">
+            <statement><p>What does <m>\exp(\theta J)</m> do to vectors?</p></statement>
           </task>
           <conclusion>
             <p>The same calculation with <m>j</m> in place of <m>J</m> gives <m>e^{j\theta}=\cos(\theta)+j\sin(\theta)</m>.</p>
