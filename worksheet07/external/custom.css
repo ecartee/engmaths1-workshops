@@ -128,3 +128,40 @@ body.letter .displaymath {
     padding-right: 0;
   }
 }
+
+/*
+ * A figure beside the first tasks. An exercise whose xml:id ends in
+ * "-figright" floats the figure in its introduction to the right, so the
+ * tasks after it run down its left side (Workshop 9's contour map). The
+ * width here overrides the one set in the source. Phones keep the figure
+ * full width above the tasks.
+ */
+.ptx-content [id$="-figright"] > .introduction .image-box {
+  float: right;
+  width: 50% !important;
+  margin: 0.25em 0 0.5em 1.5em !important;
+}
+@media (max-width: 600px) {
+  body:not(.a4):not(.letter) .ptx-content [id$="-figright"] > .introduction .image-box {
+    float: none;
+    width: 100% !important;
+    margin: 0 !important;
+  }
+}
+
+/*
+ * Room to write in a table. PreTeXt stretches only workspace to fill a
+ * printed page, so a page that is all table (Workshop 9's series table)
+ * would end half empty. In the print preview, an exercise whose xml:id
+ * ends in "-tallrows" gets table rows tall enough to write in and more
+ * space between the items of its lists. The row height is set by hand to
+ * fill that page, leaving about 20px spare in Firefox, which lays the page
+ * out a little taller than Chromium; the audit's bottom-edge check fails
+ * if it is made too tall.
+ */
+:is(body.a4, body.letter) .ptx-content [id$="-tallrows"] tr + tr > td {
+  height: 0.62in;
+}
+:is(body.a4, body.letter) .ptx-content [id$="-tallrows"] li {
+  margin-bottom: 1em;
+}
