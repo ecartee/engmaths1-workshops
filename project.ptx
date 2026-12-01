@@ -34,5 +34,8 @@
     <target name="worksheet08" format="html" source="worksheet08.ptx" deploy-dir="worksheet08">
       <stringparams html.css.extra="external/custom.css" html.js.extra="external/print-defaults.js" debug.rs.version="8.4.0"/>
     </target>
+    <target name="worksheet09" format="html" source="worksheet09.ptx" deploy-dir="worksheet09">
+      <stringparams html.css.extra="external/custom.css" html.js.extra="external/print-defaults.js" debug.rs.version="8.4.0"/>
+    </target>
   </targets>
 </project>
